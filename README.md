@@ -98,6 +98,11 @@ Clone this project and use it to create your own Next.js project. You can check 
   </tr>
   <tr height="187px">
     <td align="center" width="33%">
+      <a href="https://www.nexconn.ai/free-chat-api?utm_source=github_nextjs_boilerplate">
+        <img alt="Nexconn" src="public/assets/images/nexconn-logo.jpg?raw=true" />
+      </a>
+    </td>
+    <td align="center" width="33%">
       <a href="mailto:contact@nextjs-boilerplate.com">
         Add your logo here
       </a>
@@ -619,6 +624,11 @@ See [LICENSE](LICENSE) for more information.
     </td>
   </tr>
   <tr height="187px">
+    <td align="center" width="33%">
+      <a href="https://www.nexconn.ai/free-chat-api?utm_source=github_nextjs_boilerplate">
+        <img alt="Nexconn" src="public/assets/images/nexconn-logo.jpg?raw=true" />
+      </a>
+    </td>
     <td align="center" width="33%">
       <a href="mailto:contact@nextjs-boilerplate.com">
         Add your logo here

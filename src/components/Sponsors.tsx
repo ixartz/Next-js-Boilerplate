@@ -5,6 +5,7 @@ import checklyLogo from '@/public/assets/images/checkly-logo-light.png';
 import clerkLogo from '@/public/assets/images/clerk-logo-dark.png';
 import codeRabbitLogo from '@/public/assets/images/coderabbit-logo-light.svg';
 import crowdinLogo from '@/public/assets/images/crowdin-dark.png';
+import nexconnLogo from '@/public/assets/images/nexconn-logo.jpg';
 import nextJsBoilerplateLogo from '@/public/assets/images/nextjs-boilerplate-saas.png';
 import posthogLogo from '@/public/assets/images/posthog-logo.svg';
 import sentryLogo from '@/public/assets/images/sentry-dark.png';
@@ -85,6 +86,16 @@ export const Sponsors = () => (
             href="https://nextjs-boilerplate.com/pro-saas-starter-kit"
           >
             <Image src={nextJsBoilerplateLogo} alt="Next.js SaaS Boilerplate" width={220} />
+          </a>
+        </td>
+      </tr>
+      <tr className="h-56">
+        <td className="border-2 border-gray-300 p-3">
+          <a
+            aria-label="Visit Nexconn"
+            href="https://www.nexconn.ai/free-chat-api?utm_source=github_nextjs_boilerplate"
+          >
+            <Image src={nexconnLogo} alt="Nexconn" width={220} />
           </a>
         </td>
       </tr>
