@@ -23,8 +23,10 @@ const baseConfig: NextConfig = {
   outputFileTracingIncludes: {
     '/': ['./migrations/**/*'],
   },
-  headers() {
-    return Promise.resolve([
+  // Next.js requires `headers` to return a Promise even for static response headers.
+  // oxlint-disable-next-line require-await
+  async headers() {
+    return [
       {
         source: '/(.*)',
         headers: [
@@ -46,7 +48,7 @@ const baseConfig: NextConfig = {
           },
         ],
       },
-    ]);
+    ];
   },
 };
 
