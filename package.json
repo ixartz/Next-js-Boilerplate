@@ -35,7 +35,7 @@
     "@clerk/nextjs": "7.5.12",
     "@hookform/resolvers": "5.9.1",
     "@logtape/logtape": "2.3.1",
-    "@sentry/nextjs": "10.70.0",
+    "@sentry/nextjs": "10.75.2",
     "@t3-oss/env-nextjs": "0.13.11",
     "drizzle-orm": "0.45.2",
     "next": "16.5.0",
@@ -45,7 +45,7 @@
     "react-dom": "19.3.1",
     "react-hook-form": "7.85.0",
     "translation-resilience": "0.3.0",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@chromatic-com/playwright": "0.14.11",
