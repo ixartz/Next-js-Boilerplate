@@ -7,6 +7,8 @@ test.describe('I18n', () => {
     }) => {
       await page.goto('/');
 
+      await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+
       await expect(
         page.getByRole('heading', {
           name: 'Boilerplate Code for Your Next.js Project with Tailwind CSS',
@@ -14,6 +16,8 @@ test.describe('I18n', () => {
       ).toBeVisible();
 
       await page.getByLabel('Change language').selectOption('fr');
+
+      await expect(page.locator('html')).toHaveAttribute('lang', 'fr');
 
       await expect(
         page.getByRole('heading', {
