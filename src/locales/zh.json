@@ -1,0 +1,78 @@
+{
+  "RootLayout": {
+    "home_link": "首页",
+    "about_link": "关于",
+    "counter_link": "计数器",
+    "portfolio_link": "作品集",
+    "sign_in_link": "登录",
+    "sign_up_link": "注册"
+  },
+  "BaseTemplate": {
+    "description": "使用 Tailwind CSS 的 Nextjs Boilerplate 入门代码",
+    "footer_text": "© {year} {name}。由 <author></author> 制作。",
+    "main_navigation_label": "主导航"
+  },
+  "Index": {
+    "meta_title": "Next.js Boilerplate 介绍",
+    "meta_description": "Next.js Boilerplate 是您项目的理想入门代码。使用 Next.js 框架构建您的 React 应用。",
+    "sponsors_title": "赞助商",
+    "zap_emoji_label": "闪电"
+  },
+  "Counter": {
+    "meta_title": "计数器",
+    "meta_description": "数据库操作示例",
+    "security_powered_by": "安全、机器人检测与速率限制由以下服务提供"
+  },
+  "CounterForm": {
+    "presentation": "计数器的值存储在数据库中，并按您提供的值递增。",
+    "label_increment": "递增",
+    "button_increment": "递增",
+    "error_increment_range": "值必须介于 1 和 3 之间"
+  },
+  "CurrentCount": {
+    "count": "计数：{count}"
+  },
+  "About": {
+    "meta_title": "关于",
+    "meta_description": "关于页面描述",
+    "about_paragraph": "欢迎来到我们的关于页面！我们是一支充满热情、致力于打造出色软件的团队。",
+    "translation_powered_by": "翻译由以下服务提供"
+  },
+  "Portfolio": {
+    "meta_title": "作品集",
+    "meta_description": "欢迎来到我的作品集页面！",
+    "presentation": "欢迎来到我的作品集页面！在这里您将看到我精心挑选的作品与成果。通过这个作品集，我展示了自己的专业能力、创造力，以及我能为您的项目带来的价值。",
+    "portfolio_name": "作品集 {name}",
+    "error_reporting_powered_by": "错误报告由以下服务提供"
+  },
+  "PortfolioSlug": {
+    "meta_title": "作品集 {slug}",
+    "meta_description": "作品集 {slug} 描述",
+    "header": "作品集 {slug}",
+    "content": "为一场企业活动制作了一系列宣传材料和品牌元素。打造了视觉统一的主题，涵盖标志、海报、横幅和数字素材。融入客户的品牌形象，同时注入现代而创新的气息。",
+    "code_review_powered_by": "代码审查由以下服务提供"
+  },
+  "SignIn": {
+    "meta_title": "登录",
+    "meta_description": "通过我们易用的登录流程，轻松登录您的账户。"
+  },
+  "SignUp": {
+    "meta_title": "注册",
+    "meta_description": "通过我们直观的注册流程，轻松创建账户。"
+  },
+  "Dashboard": {
+    "hello_message": "你好 {email}！",
+    "alternative_message": "需要高级功能？多租户与团队、角色与权限、Shadcn UI、使用 oRPC 的端到端类型安全、Stripe 支付、浅色/深色模式。试试 <url></url>。",
+    "max_message": "或者，需要自托管的身份验证方案（Better Auth）？试试 <url></url>。"
+  },
+  "DashboardLayout": {
+    "meta_title": "控制台",
+    "meta_description": "从控制台管理您的账户。",
+    "dashboard_link": "控制台",
+    "user_profile_link": "管理您的账户",
+    "sign_out": "退出登录"
+  },
+  "LocaleSwitcher": {
+    "change_language": "切换语言"
+  }
+}
